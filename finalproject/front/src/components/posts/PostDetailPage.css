@@ -1,0 +1,92 @@
+.post-detail-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--color-surface);
+    padding: var(--spacing-6);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+}
+
+.post-detail-header {
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: var(--spacing-4);
+    margin-bottom: var(--spacing-4);
+}
+
+.post-detail-header h1 {
+    font-size: clamp(2rem, 5vw, 2.75rem);
+    line-height: 1.2;
+    margin-bottom: var(--spacing-3);
+}
+
+.post-detail-meta {
+    display: flex;
+    gap: var(--spacing-4);
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+.post-detail-content {
+    line-height: 1.7;
+    font-size: 1.1rem;
+    color: var(--color-text-light);
+}
+
+.post-detail-content p {
+    white-space: pre-wrap;
+    /* Preserves line breaks from the content */
+    margin-bottom: var(--spacing-3);
+}
+
+/* Comments Section */
+.comments-section {
+    margin-top: var(--spacing-6);
+    padding-top: var(--spacing-5);
+    border-top: 1px solid var(--color-border);
+}
+
+.comments-section h2 {
+    font-size: 1.75rem;
+    margin-bottom: var(--spacing-4);
+}
+
+.comments-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-4);
+}
+
+.comment-card {
+    background-color: var(--color-background);
+    padding: var(--spacing-4);
+    border-radius: var(--border-radius);
+    border: 1px solid var(--color-border);
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-2);
+    flex-wrap: wrap;
+    gap: var(--spacing-2);
+}
+
+.comment-author {
+    font-weight: 600;
+}
+
+.comment-date {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+}
+
+.comment-body {
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .post-detail-container {
+        padding: var(--spacing-4);
+    }
+}
